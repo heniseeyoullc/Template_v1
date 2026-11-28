@@ -5,9 +5,11 @@ import "../../../assets/styles/sass/components/infrastructure/common/Button.sass
 
 import { ButtonProps } from "../../../types/index.types";
 
-function Button({ className, children }: ButtonProps) {
+function Button({ className, children, ...props }: ButtonProps) {
   return (
-    <button className={className}>{children ? children : "Button"}</button>
+    <button className={className} {...props}>
+      {children ? children : "Button"}
+    </button>
   );
 }
 

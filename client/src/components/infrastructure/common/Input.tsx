@@ -5,8 +5,8 @@ import "../../assets/style/sass/components/infrastructure/common/Input.sass";
 
 import { InputProps } from "../../../types/index.types";
 
-function Input({ className }: InputProps) {
-  return <input className={className} />;
+function Input({ className, ...props }: InputProps) {
+  return <input className={className} {...props} />;
 }
 
 export default React.memo(Input);

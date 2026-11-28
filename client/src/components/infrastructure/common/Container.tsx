@@ -5,8 +5,12 @@ import "../../../assets/styles/sass/components/infrastructure/common/Container.s
 
 import { ContainerProps } from "../../../types/index.types";
 
-function Container({ children, className }: ContainerProps) {
-  return <section className={className}>{children}</section>;
+function Container({ children, className, ...props }: ContainerProps) {
+  return (
+    <section className={className} {...props}>
+      {children}
+    </section>
+  );
 }
 
 export default React.memo(Container);

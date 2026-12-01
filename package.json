@@ -4,8 +4,12 @@
   "description": "Professional Template for any future projects",
   "main": "server.ts",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "push": "node push.js"
+    "push": "node push.js",
+    "install:all": "npm ci --prefix server && yarn --cwd client install --frozen-lockfile",
+    "lint": "npm run lint --prefix server",
+    "build": "yarn --cwd client build && npm run build --prefix server",
+    "test": "yarn --cwd client test:ci && npm test --prefix server",
+    "start": "npm start --prefix server"
   },
   "repository": {
     "type": "git",

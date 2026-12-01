@@ -22,9 +22,9 @@ jobs:
       - run: npm run build
       - run: npm test
 
-  deploy:
-    needs: test
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-    runs-on: ubuntu-latest
-    steps:
-      - run: curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
+#   deploy:
+#     needs: test
+#     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+#     runs-on: ubuntu-latest
+#     steps:
+#       - run: curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"

@@ -9,7 +9,7 @@
     "lint": "npm run lint --prefix server",
     "build": "yarn --cwd client build && npm run build --prefix server",
     "test": "yarn --cwd client test:ci && npm test --prefix server",
-    "start": "npm start --prefix server"
+    "dev": "npm run dev --prefix server"
   },
   "repository": {
     "type": "git",

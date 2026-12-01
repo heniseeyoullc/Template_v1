@@ -5,6 +5,7 @@
   "main": "server.ts",
   "scripts": {
     "test": "vitest run --passWithNoTests",
+    "lint": "tsc --noEmit",
     "server": "nodemon",
     "client": "cd .. && cd client && yarn install && yarn run build && yarn start",
     "dev": "concurrently \"npm run server\" \"npm run client\""

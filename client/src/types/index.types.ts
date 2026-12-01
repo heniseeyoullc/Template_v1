@@ -12,6 +12,7 @@ export interface InputProps {
 
 export interface ProgressProps {
   className?: string;
+  value?: number;
 }
 
 export interface ContainerProps {

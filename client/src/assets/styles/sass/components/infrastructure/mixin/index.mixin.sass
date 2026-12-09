@@ -1,0 +1,14 @@
+@mixin reset()
+    margin: 0
+    padding: 0
+    box-sizing: border-box
+
+    @debug "reset mixin called"
+
+@mixin unable-highlight-light()
+    -webkit-user-select: none
+    -moz-user-select: none
+    -ms-user-select: none
+    user-select: none
+
+    @debug "stop-highlight-light mixin called"

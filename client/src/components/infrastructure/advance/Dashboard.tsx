@@ -4,10 +4,11 @@ import { DashboardProps } from "../../../types/index.types";
 
 import Container from "../common/Container";
 
-function Dashboard({ className, ...props }: DashboardProps) {
+function Dashboard({ className, children, ...props }: DashboardProps) {
   return (
     <Container className={className} {...props}>
       {/* Dashboard component goes here */}
+      {children}
     </Container>
   );
 }

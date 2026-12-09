@@ -35,4 +35,5 @@ export interface LoadingProps {
 
 export interface DashboardProps {
   className?: string;
+  children?: React.ReactNode;
 }

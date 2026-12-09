@@ -1,6 +1,9 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App";
+
+// @ts-ignore -- Sass is handled by the bundler.
+import "./assets/styles/sass/components/infrastructure/index.sass";
 import reportWebVitals from "./reportWebVitals";
 
 const root = ReactDOM.createRoot(

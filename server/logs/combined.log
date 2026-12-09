@@ -127,3 +127,8 @@
 {"level":"info","time":"2026-12-01T23:18:19.915Z","service":"server","env":"development","msg":"Shutdown complete"}
 {"level":"info","time":"2026-12-01T23:18:21.823Z","service":"server","env":"development","msg":"✅ Server running at http://localhost:5001 in development mode"}
 {"level":"info","time":"2026-12-01T23:20:30.509Z","service":"server","env":"development","msg":"✅ Server running at http://localhost:5001 in development mode"}
+{"level":"info","time":"2026-12-09T01:53:38.428Z","service":"server","env":"development","msg":"✅ Server running at http://localhost:5001 in development mode"}
+{"level":"info","time":"2026-12-09T02:27:59.317Z","service":"server","env":"development","msg":"SIGINT received, shutting down gracefully…"}
+{"level":"info","time":"2026-12-09T02:27:59.322Z","service":"server","env":"development","msg":"HTTP server closed"}
+{"level":"info","time":"2026-12-09T02:27:59.322Z","service":"server","env":"development","msg":"Shutdown complete"}
+{"level":"info","time":"2026-12-09T02:28:02.692Z","service":"server","env":"development","msg":"✅ Server running at http://localhost:5001 in development mode"}

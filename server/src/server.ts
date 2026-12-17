@@ -11,7 +11,7 @@ import app from "@/main/app";
 import env from "@/config/env.config";
 import logger from "@/utils/logger.utils";
 
-// import { connectDatabase, disconnectDatabase } from "./database/db";
+import { connectDatabase, disconnectDatabase } from "./database/db";
 
 /* -------------------------------------------------------------------------- */
 /* Boot                                                                       */
@@ -32,7 +32,7 @@ let server: Server | undefined;
 
 async function start(): Promise<void> {
   try {
-    // await connectDatabase();
+    await connectDatabase();
 
     server = app.listen(env.PORT, () => {
       logger.info(
@@ -47,7 +47,7 @@ async function start(): Promise<void> {
      * running without a database answers every request with a confusing error
      * instead of telling you the database is down.
      */
-    // await disconnectDatabase().catch(() => undefined);
+    await disconnectDatabase().catch(() => undefined);
 
     if (env.NODE_ENV == "production") {
       process.exit(1);
@@ -68,6 +68,7 @@ let shuttingDown = false;
  */
 async function shutdown(signal: string): Promise<void> {
   if (shuttingDown) return;
+
   shuttingDown = true;
 
   logger.info(`${signal} received, shutting down gracefully…`);
@@ -88,7 +89,7 @@ async function shutdown(signal: string): Promise<void> {
       logger.info("HTTP server closed");
     }
 
-    // await disconnectDatabase();
+    await disconnectDatabase();
     logger.info("Shutdown complete");
     process.exit(0);
   } catch (err) {

@@ -1,7 +1,7 @@
 import React from "react";
 
 function Error() {
-  return <></>;
+  return <p></p>;
 }
 
 export default Error;

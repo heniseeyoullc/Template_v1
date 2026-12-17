@@ -135,3 +135,17 @@
 {"level":"info","time":"2026-12-09T02:53:25.744Z","service":"server","env":"development","msg":"SIGINT received, shutting down gracefully…"}
 {"level":"info","time":"2026-12-09T02:53:25.753Z","service":"server","env":"development","msg":"HTTP server closed"}
 {"level":"info","time":"2026-12-09T02:53:25.754Z","service":"server","env":"development","msg":"Shutdown complete"}
+{"level":"info","time":"2026-12-17T22:42:18.189Z","service":"server","env":"development","msg":"✅ Connected to localhost:5432/kevroo database successfully"}
+{"level":"info","time":"2026-12-17T22:42:18.200Z","service":"server","env":"development","msg":"✅ PostgresSQL connected: localhost:5432/kevroo"}
+{"level":"info","time":"2026-12-17T22:42:18.201Z","service":"server","env":"development","msg":"✅ Server running at http://localhost:5001 in development mode"}
+{"level":"info","time":"2026-12-17T22:49:10.888Z","service":"server","env":"development","msg":"SIGINT received, shutting down gracefully…"}
+{"level":"info","time":"2026-12-17T22:49:10.893Z","service":"server","env":"development","msg":"HTTP server closed"}
+{"level":"info","time":"2026-12-17T22:49:10.894Z","service":"server","env":"development","msg":"Postgres pool closed"}
+{"level":"info","time":"2026-12-17T22:49:10.895Z","service":"server","env":"development","msg":"Shutdown complete"}
+{"level":"info","time":"2026-12-17T22:49:13.156Z","service":"server","env":"development","msg":"✅ Connected to localhost:5432/kevroo database successfully"}
+{"level":"info","time":"2026-12-17T22:49:13.159Z","service":"server","env":"development","msg":"✅ PostgresSQL connected: localhost:5432/kevroo"}
+{"level":"info","time":"2026-12-17T22:49:13.161Z","service":"server","env":"development","msg":"✅ Server running at http://localhost:5001 in development mode"}
+{"level":"info","time":"2026-12-17T22:49:26.836Z","service":"server","env":"development","msg":"SIGINT received, shutting down gracefully…"}
+{"level":"info","time":"2026-12-17T22:49:26.839Z","service":"server","env":"development","msg":"HTTP server closed"}
+{"level":"info","time":"2026-12-17T22:49:26.840Z","service":"server","env":"development","msg":"Postgres pool closed"}
+{"level":"info","time":"2026-12-17T22:49:26.840Z","service":"server","env":"development","msg":"Shutdown complete"}

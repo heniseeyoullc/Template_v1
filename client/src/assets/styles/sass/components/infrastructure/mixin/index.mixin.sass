@@ -12,3 +12,11 @@
     user-select: none
 
     @debug "stop-highlight-light mixin called"
+
+@mixin center($direction: both, $justify: center, $align: center)
+    display: flex
+    flex-direction: $direction
+    justify-content: $justify
+    align-items: $align
+
+    @debug "center mixin called with direction: #{$direction}, justify: #{$justify}, align: #{$align}"

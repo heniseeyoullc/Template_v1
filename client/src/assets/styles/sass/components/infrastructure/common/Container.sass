@@ -1,0 +1,13 @@
+@use '../mixin/index.mixin.sass' as mixin
+
+.dashboard
+    min-height: 90vh
+    width: clamp(20rem, 90vw, 75rem)
+    border-radius: 0 1rem 1rem 1rem
+    position: relative
+    overflow: hidden
+    transition: all 0.5s ease-in-out
+    +mixin.center(column, center, center)
+
+    &:hover
+        border: none

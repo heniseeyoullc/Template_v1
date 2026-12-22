@@ -6,9 +6,7 @@ import Dashboard from "../components/infrastructure/advance/Dashboard";
 function Home() {
   return (
     <Container>
-      <Dashboard className={`dashboard`}>
-        <h1>Hello</h1>
-      </Dashboard>
+      <Dashboard className={`dashboard`}></Dashboard>
     </Container>
   );
 }

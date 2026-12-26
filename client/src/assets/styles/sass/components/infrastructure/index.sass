@@ -1,9 +1,19 @@
 @use "mixin/index.mixin.sass" as mixin
 
-*
+*,
+*::before,
+*::after
+    box-sizing: border-box
+
     +mixin.reset()
 html, body
     +mixin.center(row, center, center)
+
+section
+    width: 100%
+    min-height: 90vh
+    padding: 2rem
+    box-sizing: border-box
 
 h1,h2,h3,h4,h5,h6
     +mixin.unable-highlight-light()

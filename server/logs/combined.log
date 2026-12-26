@@ -169,3 +169,7 @@
 {"level":"info","time":"2026-12-21T22:19:59.479Z","service":"server","env":"development","msg":"✅ Connected to localhost:5432/kevroo database successfully"}
 {"level":"info","time":"2026-12-21T22:19:59.490Z","service":"server","env":"development","msg":"✅ PostgresSQL connected: localhost:5432/kevroo"}
 {"level":"info","time":"2026-12-21T22:19:59.492Z","service":"server","env":"development","msg":"✅ Server running at http://localhost:5001 in development mode"}
+{"level":"info","time":"2026-12-26T16:15:33.936Z","service":"server","env":"development","msg":"SIGINT received, shutting down gracefully…"}
+{"level":"info","time":"2026-12-26T16:15:33.959Z","service":"server","env":"development","msg":"HTTP server closed"}
+{"level":"info","time":"2026-12-26T16:15:33.971Z","service":"server","env":"development","msg":"Postgres pool closed"}
+{"level":"info","time":"2026-12-26T16:15:33.972Z","service":"server","env":"development","msg":"Shutdown complete"}

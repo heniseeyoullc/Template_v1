@@ -1,12 +1,14 @@
 import React from "react";
 
-// @ts-ignore
+import { FooterProps } from "../../../types/index.types";
+
+// @ts-ignore Importing SASS file for styling purposes
 import "../../../assets/styles/sass/components/infrastructure/common/Footer.sass";
 
-function Footer() {
+function Footer({ className, children, ...props }: FooterProps) {
   return (
-    <footer>
-      <h1>Footer</h1>
+    <footer className={className} {...props}>
+      {children}
     </footer>
   );
 }

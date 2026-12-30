@@ -1,7 +1,7 @@
 import React from "react";
 
 // @ts-ignore
-import styles from "./Dashboard.sass";
+import "./Dashboard.sass";
 
 import { DashboardProps } from "./Dashboard.types";
 

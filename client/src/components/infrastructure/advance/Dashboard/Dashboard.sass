@@ -1,1 +1,18 @@
+@use"../../../../assets/styles/sass/infrastructure/components/mixin/index.mixin" as mixin
 
+.dashboard
+    min-height: 95vh
+    width: clamp(90rem, 90vw, 95rem)
+    border-radius: 0 1rem 1rem 1rem
+    position: relative
+    overflow: hidden
+    transition: all 0.5s ease-in-out
+    border-radius: 30px
+    background: #ffffff
+    border: none
+    box-shadow: 5px 5px 10px #e8e8e8,-5px -5px 10px #ffffff
+
+    +mixin.center(row, center, center)
+
+    &:hover
+        box-shadow: none
